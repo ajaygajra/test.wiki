@@ -1,2 +1,2 @@
-**Welcome to the test wiki!**
-*welcome to testpage*
+**Welcome to Sparkchat!**
+click [*here*](SparkchatAPI.md) to see the API

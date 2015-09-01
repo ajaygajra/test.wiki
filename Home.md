@@ -1,2 +1,2 @@
 **Welcome to Sparkchat!**
-click [*here*](/SparkchatAPI.md) to see the API
+click [*here*](SparkchatAPI) to see the API
